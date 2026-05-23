@@ -1,0 +1,6 @@
+{
+  "name": "Marido De Aluguel",
+  "description": "Um marketplace inteligente e completo para conectar prestadores de serviços (Maridos de Aluguel) a clientes próximos em todo o Brasil.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
